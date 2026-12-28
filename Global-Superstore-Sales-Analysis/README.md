@@ -25,4 +25,4 @@ An exploratory data analysis project focused on evaluating sales performance, pr
 
 ## Interactive Dashboard
 
-[View Global Superstore Dashboard]([https://datastudio.google.com/reporting/7f5f06a5-a6b6-4c75-8824-7d4f7fb6d7b1])
+[View Global Superstore Dashboard](https://datastudio.google.com/reporting/7f5f06a5-a6b6-4c75-8824-7d4f7fb6d7b1)
